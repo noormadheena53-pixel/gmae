@@ -132,7 +132,7 @@ class _GameScreenState extends State<GameScreen>
                     vertical: 7,
                   ),
                   decoration: BoxDecoration(
-                    color: Colors.black.withOpacity(0.72),
+                    color: Colors.black.withAlpha(184),
                     borderRadius: BorderRadius.circular(20),
                   ),
                   child: Text(
@@ -214,12 +214,12 @@ class _GameScreenState extends State<GameScreen>
                         width: 74,
                         height: 74,
                         decoration: BoxDecoration(
-                          color: Colors.redAccent.withOpacity(0.88),
+                          color: Colors.redAccent.withAlpha(224),
                           shape: BoxShape.circle,
                           border: Border.all(color: Colors.white70, width: 2.5),
                           boxShadow: [
                             BoxShadow(
-                              color: Colors.black.withOpacity(0.35),
+                              color: Colors.black.withAlpha(90),
                               blurRadius: 8,
                             ),
                           ],
@@ -253,7 +253,7 @@ class _GameScreenState extends State<GameScreen>
                 width: 300,
                 padding: const EdgeInsets.all(16),
                 decoration: BoxDecoration(
-                  color: const Color(0xFF1A242F).withOpacity(0.95),
+                  color: const Color(0xFF1A242F).withAlpha(242),
                   borderRadius: BorderRadius.circular(16),
                   border: Border.all(color: Colors.tealAccent, width: 1.5),
                 ),
@@ -354,7 +354,7 @@ class _GameScreenState extends State<GameScreen>
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
       decoration: BoxDecoration(
-        color: color.withOpacity(0.85),
+        color: color.withAlpha(217),
         borderRadius: BorderRadius.circular(12),
       ),
       child: Row(
@@ -418,7 +418,7 @@ class _GameScreenState extends State<GameScreen>
       child: Container(
         padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
         decoration: BoxDecoration(
-          color: color.withOpacity(0.9),
+          color: color.withAlpha(230),
           borderRadius: BorderRadius.circular(20),
           border: Border.all(color: Colors.white38),
         ),

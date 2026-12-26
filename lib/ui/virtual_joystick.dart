@@ -48,7 +48,7 @@ class _VirtualJoystickState extends State<VirtualJoystick> {
         height: 116,
         decoration: BoxDecoration(
           shape: BoxShape.circle,
-          color: Colors.black.withOpacity(0.32),
+          color: Colors.black.withAlpha(82),
           border: Border.all(color: Colors.white30, width: 2),
         ),
         child: Center(
@@ -59,10 +59,10 @@ class _VirtualJoystickState extends State<VirtualJoystick> {
               height: 46,
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
-                color: Colors.white.withOpacity(0.75),
+                color: Colors.white.withAlpha(191),
                 boxShadow: [
                   BoxShadow(
-                    color: Colors.black.withOpacity(0.3),
+                    color: Colors.black.withAlpha(77),
                     blurRadius: 6,
                   ),
                 ],

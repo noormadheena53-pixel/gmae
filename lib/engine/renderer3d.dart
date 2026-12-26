@@ -124,10 +124,15 @@ class Renderer3D {
           dayFactor,
         )!;
 
-        final r = (face.color.red * light + fireBoost * 45).round().clamp(0, 255);
-        final g = (face.color.green * light + fireBoost * 18).round().clamp(0, 255);
-        final b = (face.color.blue * light).round().clamp(0, 255);
-        final lit = Color.fromARGB(face.color.alpha, r, g, b);
+        final r = ((face.color.r * 255.0) * light + fireBoost * 45)
+            .round()
+            .clamp(0, 255);
+        final g = ((face.color.g * 255.0) * light + fireBoost * 18)
+            .round()
+            .clamp(0, 255);
+        final b = ((face.color.b * 255.0) * light).round().clamp(0, 255);
+        final a = (face.color.a * 255.0).round().clamp(0, 255);
+        final lit = Color.fromARGB(a, r, g, b);
         shaded = Color.lerp(lit, fogColor, fogT)!;
       }
 

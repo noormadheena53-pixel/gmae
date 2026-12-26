@@ -99,13 +99,13 @@ class WorldPainter extends CustomPainter {
     canvas.drawCircle(
       center,
       mapRadius + 3,
-      Paint()..color = Colors.black.withOpacity(0.55),
+      Paint()..color = Colors.black.withAlpha(140),
     );
     // Island circle
     canvas.drawCircle(
       center,
       mapRadius * 0.92,
-      Paint()..color = const Color(0xFF4CAF50).withOpacity(0.8),
+      Paint()..color = const Color(0xFF4CAF50).withAlpha(204),
     );
 
     // Campfires
