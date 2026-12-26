@@ -85,7 +85,7 @@ class GameState {
     for (int attempt = 0; attempt < 15; attempt++) {
       final angle = _rng.nextDouble() * math.pi * 2;
       final minR = type == WorldObjectType.rock ? 8.0 : 5.0;
-      final maxR = IslandTerrain.islandRadius - 6.0;
+      const maxR = IslandTerrain.islandRadius - 6.0;
       final r = minR + _rng.nextDouble() * (maxR - minR);
       final x = math.cos(angle) * r;
       final z = math.sin(angle) * r;
